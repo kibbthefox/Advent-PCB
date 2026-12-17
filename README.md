@@ -2,7 +2,7 @@
 
 This was made for the Hackclub program advent!
 
-It is my first PCB and it is a business card. It's purpose is to send a link to anything that taps it, like a phone. Since this was my first time fully designing a PCB, it was very challenging. Figuring out the tools of the software like the wiring tool and all the components are meant to connect was difficult. I eventually was able to finish it though!
+It is my first PCB and it is a business card. It's purpose is to send a link to anything that taps it, like a phone. Since this was my first time fully designing a PCB, it was very challenging. Figuring out the tools of the software like the wiring tool and also which components would connect was difficult. I eventually was able to finish it though!
 
 The design on the card a drawing of my fursona that I made :3
 
